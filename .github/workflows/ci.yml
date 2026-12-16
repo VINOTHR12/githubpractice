@@ -20,8 +20,13 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
 
-      - name: Run CI checks
-        run: echo "CI pipeline is running"
+      - name: Setup Node JS
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Build
+        run: npm run build
 
   test:
     runs-on: ubuntu-slim
