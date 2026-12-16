@@ -28,7 +28,7 @@ jobs:
 
     steps:
       - name: Code Checks
-        run: echo "code check done
+        run: echo "code check done"
       - name: Status Check
         if: failure()
         run: echo "Testing failed"
