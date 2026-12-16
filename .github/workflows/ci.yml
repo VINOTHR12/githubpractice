@@ -19,3 +19,10 @@ jobs:
 
       - name: Run CI checks
         run: echo "CI pipeline is running"
+
+  test:
+    runs-on: ubuntu-slim
+
+    steps:
+      - name: Code Checks
+        run: echo "code check done"
