@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   build:
-    if: github.ref == 'ref/heads/dev'
+    if: github.ref == 'ref/heads/main'
     runs-on: ubuntu-latest
 
     steps:
