@@ -26,4 +26,14 @@ jobs:
 
     steps:
       - name: Code Checks
-        run: echo "code check done"
+        run: echo "code check done
+      - name: Status Check
+        if: failure()
+        run: echo "Testing failed
+
+  deploy:
+    runs-on: ubuntu-slim
+
+    steps:
+    - name: Deploy Dev
+      run: echo "deployed successfully"
